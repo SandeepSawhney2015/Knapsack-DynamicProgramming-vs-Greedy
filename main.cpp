@@ -233,7 +233,7 @@ int main(){
                 makeItem(100, 9),
                 makeItem(60, 5),
                 makeItem(59, 5),
-                makeItem(1, 1)
+                makeItem(40, 2)
             },
             10
         },
